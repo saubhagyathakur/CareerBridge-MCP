@@ -1,0 +1,6 @@
+{
+  "name": "CareerBridge MCP",
+  "description": "AI career guidance, resume creation, skill gap analysis, and internship matching powered by a Model Context Protocol server.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

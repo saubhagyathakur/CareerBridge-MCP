@@ -1,0 +1,304 @@
+{
+  "users": [
+    {
+      "id": "usr_demo_candidate",
+      "name": "Alex Chen",
+      "email": "alex.chen@careerbridge.demo",
+      "passwordHash": "",
+      "role": "candidate",
+      "targetRole": "Full-Stack Software Engineering Intern",
+      "university": "Pacific Institute of Technology",
+      "graduationYear": "2027",
+      "skills": [
+        "TypeScript",
+        "React",
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "Git",
+        "Tailwind CSS"
+      ],
+      "createdAt": "2026-12-08T09:40:13.332Z"
+    }
+  ],
+  "resumes": [
+    {
+      "id": "res_ee84575c-4441-40d5-9169-8990053da35a",
+      "userId": "usr_demo_candidate",
+      "title": "Full-Stack Software Engineering Intern — Primary Resume",
+      "targetRole": "Full-Stack Software Engineering Intern",
+      "fullName": "Alex Chen",
+      "email": "alex.chen@careerbridge.demo",
+      "phone": "(415) 555-0194",
+      "location": "San Francisco, CA",
+      "links": "github.com/alexchen · linkedin.com/in/alexchen",
+      "summary": "Computer Science undergraduate focused on full-stack TypeScript systems, Express APIs, and applied AI workflows using Model Context Protocol servers.",
+      "skills": {
+        "languages": [
+          "TypeScript",
+          "JavaScript",
+          "Python",
+          "SQL"
+        ],
+        "frameworks": [
+          "React",
+          "Node.js",
+          "Express",
+          "Tailwind CSS"
+        ],
+        "tools": [
+          "MongoDB",
+          "Git",
+          "Docker",
+          "Model Context Protocol (MCP)"
+        ]
+      },
+      "experience": [
+        {
+          "id": "exp-1",
+          "role": "Software Engineering Student Researcher",
+          "organization": "University Systems Lab",
+          "duration": "May 2026 – Present",
+          "location": "Campus Lab",
+          "bullets": [
+            "Built a React and Node.js analytics portal used by 140+ students to inspect experiment benchmarks.",
+            "Implemented JWT authentication and MongoDB document indexing, cutting query latency by 38%."
+          ]
+        }
+      ],
+      "projects": [
+        {
+          "id": "proj-1",
+          "name": "CampusCode Review Assistant",
+          "techStack": "TypeScript, React, Express, MCP",
+          "link": "github.com/alexchen/campuscode-mcp",
+          "bullets": [
+            "Designed an MCP server exposing repository diff tools to IDE assistants with schema-validated JSON-RPC responses.",
+            "Automated unit-test coverage reports across 18 student repositories."
+          ]
+        }
+      ],
+      "education": [
+        {
+          "id": "edu-1",
+          "institution": "Pacific Institute of Technology",
+          "degree": "B.S. in Computer Science",
+          "graduation": "Expected May 2027",
+          "gpa": "3.84 / 4.00",
+          "coursework": "Data Structures, Distributed Systems, Databases, Machine Learning"
+        }
+      ],
+      "updatedAt": "2026-12-08T09:40:13.335Z"
+    }
+  ],
+  "skillAnalyses": [],
+  "internships": [
+    {
+      "id": "int-veridian-ai",
+      "title": "Applied AI & MCP Platform Intern",
+      "company": "Veridian Cloud Systems",
+      "location": "San Francisco, CA",
+      "workMode": "Hybrid",
+      "track": "AI & Machine Learning",
+      "stipend": "$48 / hr",
+      "duration": "12 Weeks · Summer 2027",
+      "deadline": "2027-02-15",
+      "requiredSkills": [
+        "TypeScript",
+        "Node.js",
+        "LLM APIs",
+        "REST APIs",
+        "Model Context Protocol (MCP)"
+      ],
+      "preferredSkills": [
+        "React",
+        "Evaluation Metrics",
+        "Streaming SSE",
+        "MongoDB"
+      ],
+      "description": "Build Model Context Protocol servers and agentic workflow tools that connect enterprise engineering documentation to AI copilots.",
+      "applyUrl": "https://careers.example.com/veridian-ai-mcp"
+    },
+    {
+      "id": "int-northstar-fs",
+      "title": "Full-Stack Software Engineering Intern",
+      "company": "Northstar Financial Tech",
+      "location": "New York, NY",
+      "workMode": "Hybrid",
+      "track": "Software Engineering",
+      "stipend": "$45 / hr",
+      "duration": "12 Weeks · Summer 2027",
+      "deadline": "2027-01-30",
+      "requiredSkills": [
+        "React",
+        "TypeScript",
+        "Node.js",
+        "Express",
+        "SQL / MongoDB"
+      ],
+      "preferredSkills": [
+        "Authentication (JWT)",
+        "Tailwind CSS",
+        "Testing (Jest/Vitest)",
+        "Docker"
+      ],
+      "description": "Own customer-facing treasury dashboards and high-reliability Express microservices backed by MongoDB and strict schema validation.",
+      "applyUrl": "https://careers.example.com/northstar-fullstack"
+    },
+    {
+      "id": "int-kestrel-backend",
+      "title": "Backend & API Infrastructure Intern",
+      "company": "Kestrel Telemetry",
+      "location": "Remote (US / Canada)",
+      "workMode": "Remote",
+      "track": "Backend Engineering",
+      "stipend": "$44 / hr",
+      "duration": "10 Weeks · Spring/Summer 2027",
+      "deadline": "2027-02-01",
+      "requiredSkills": [
+        "Node.js",
+        "MongoDB",
+        "Authentication (JWT)",
+        "REST APIs",
+        "Docker"
+      ],
+      "preferredSkills": [
+        "Redis",
+        "Rate Limiting",
+        "OpenAPI",
+        "CI/CD"
+      ],
+      "description": "Scale high-throughput ingestion pipelines, implement JWT tenant isolation, and optimize database indexing strategies.",
+      "applyUrl": "https://careers.example.com/kestrel-backend"
+    },
+    {
+      "id": "int-meridian-fe",
+      "title": "Product Frontend Engineering Intern",
+      "company": "Meridian Workspace",
+      "location": "Seattle, WA",
+      "workMode": "Hybrid",
+      "track": "Frontend & Product",
+      "stipend": "$42 / hr",
+      "duration": "12 Weeks · Summer 2027",
+      "deadline": "2027-02-20",
+      "requiredSkills": [
+        "React",
+        "TypeScript",
+        "CSS / Tailwind",
+        "Accessibility (WCAG)",
+        "HTML5"
+      ],
+      "preferredSkills": [
+        "Figma",
+        "State Management",
+        "Web Vitals",
+        "Component Testing"
+      ],
+      "description": "Design and ship collaborative document-editing surfaces, keyboard shortcuts, and accessible data visualizations.",
+      "applyUrl": "https://careers.example.com/meridian-frontend"
+    },
+    {
+      "id": "int-halcyon-data",
+      "title": "Data Science & Growth Analytics Intern",
+      "company": "Halcyon Health Labs",
+      "location": "Boston, MA",
+      "workMode": "On-site",
+      "track": "Data Science",
+      "stipend": "$40 / hr",
+      "duration": "12 Weeks · Summer 2027",
+      "deadline": "2027-02-10",
+      "requiredSkills": [
+        "Python",
+        "SQL",
+        "Pandas",
+        "Statistics & A/B Testing",
+        "Data Visualization"
+      ],
+      "preferredSkills": [
+        "Scikit-learn",
+        "Feature Engineering",
+        "Experiment Design"
+      ],
+      "description": "Partner with clinical product managers to analyze user activation funnels, design A/B experiments, and forecast cohort retention.",
+      "applyUrl": "https://careers.example.com/halcyon-data"
+    },
+    {
+      "id": "int-atlas-llm",
+      "title": "AI Developer Tooling Intern",
+      "company": "Atlas DevTools",
+      "location": "Remote",
+      "workMode": "Remote",
+      "track": "AI & Machine Learning",
+      "stipend": "$46 / hr",
+      "duration": "12 Weeks · Summer 2027",
+      "deadline": "2027-03-01",
+      "requiredSkills": [
+        "TypeScript",
+        "Python",
+        "Prompt Engineering",
+        "Git",
+        "RAG / Embeddings"
+      ],
+      "preferredSkills": [
+        "Model Context Protocol (MCP)",
+        "VS Code Extensions",
+        "CLI Tooling"
+      ],
+      "description": "Extend IDE assistants using Model Context Protocol servers, semantic codebase indexing, and automated test synthesis.",
+      "applyUrl": "https://careers.example.com/atlas-devtools"
+    },
+    {
+      "id": "int-solstice-cloud",
+      "title": "Cloud & Full-Stack Platform Intern",
+      "company": "Solstice Commerce",
+      "location": "Austin, TX",
+      "workMode": "Hybrid",
+      "track": "Software Engineering",
+      "stipend": "$41 / hr",
+      "duration": "12 Weeks · Summer 2027",
+      "deadline": "2027-02-25",
+      "requiredSkills": [
+        "JavaScript",
+        "React",
+        "Node.js",
+        "Express",
+        "Git"
+      ],
+      "preferredSkills": [
+        "TypeScript",
+        "MongoDB",
+        "CI/CD",
+        "REST APIs"
+      ],
+      "description": "Build merchant analytics portals and checkout integration APIs for a modern multi-tenant commerce platform.",
+      "applyUrl": "https://careers.example.com/solstice-platform"
+    },
+    {
+      "id": "int-lumen-ml",
+      "title": "Machine Learning Systems Intern",
+      "company": "Lumen Robotics",
+      "location": "Pittsburgh, PA",
+      "workMode": "On-site",
+      "track": "AI & Machine Learning",
+      "stipend": "$47 / hr",
+      "duration": "14 Weeks · Summer/Fall 2027",
+      "deadline": "2027-03-10",
+      "requiredSkills": [
+        "Python",
+        "PyTorch",
+        "Evaluation Metrics",
+        "Git",
+        "Docker"
+      ],
+      "preferredSkills": [
+        "FastAPI",
+        "Vector Databases",
+        "LLM APIs"
+      ],
+      "description": "Develop multimodal retrieval and vision-language evaluation benchmarks for autonomous warehouse inspection workflows.",
+      "applyUrl": "https://careers.example.com/lumen-ml"
+    }
+  ],
+  "trackedInternships": [],
+  "guidanceMessages": []
+}
